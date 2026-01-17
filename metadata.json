@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Necklace Photo Studio",
+  "description": "A precise tool for moms to crop, scale, and transform photos for necklace pendants with A4 print preview functionality.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
